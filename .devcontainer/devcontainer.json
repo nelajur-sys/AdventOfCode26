@@ -1,0 +1,21 @@
+// For format details, see https://aka.ms/vscode-remote/devcontainer.json or this file's README at:
+{
+	"name": "Programiranje 1",
+	// To build a Docker virtual machine locally, comment the "image" line and uncomment
+	// the "build" lines below.
+	"image": "matematik411/programiranje1:latest",
+	// "build": {
+	// 	"dockerfile": "Dockerfile"
+	// },
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"ocamllabs.ocaml-platform",
+				"ms-python.vscode-pylance",
+				"ms-toolsai.jupyter",
+				"leanprover.lean4"
+			]
+		}
+	},
+	"remoteUser": "opam"
+}
